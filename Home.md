@@ -13,6 +13,17 @@ In your *.Build.cs file add plugin dependency
 PublicDependencyModuleNames.Add("MicroBenchmarkExtension");
 ```
 
+## C++ Usage
+First of all you need to include this file to use benchmark logging  
+```#include "FunctionExecutionTimeLogger.h"```  
+Now you have all of these macros to benchmark
+* ```LOG_EXECUTION_TIME(tag, function) - LOG_EXECUTION_TIME(SomeTag, call(firstParameter, secondParameter))```
+* ```LOG_EXECUTION_TIME_WITH_EDGE_TIME(tag, edgeTime, function) - LOG_EXECUTION_TIME_WITH_EDGE_TIME(SomeTag, 0.2, call(firstParameter, secondParameter))```
+* ```LOG_FUNCTION_EXECUTION_TIME() - LOG_FUNCTION_EXECUTION_TIME()```
+* ```LOG_FUNCTION_EXECUTION_TIME_WITH_EDGE_TIME(edgeTime) - LOG_FUNCTION_EXECUTION_TIME_WITH_EDGE_TIME(0.2)```
+* ```LOG_FUNCTION_EXECUTION_TIME_WITH_TAG(tag) - LOG_FUNCTION_EXECUTION_TIME_WITH_TAG(SomeTag)```
+* ```LOG_FUNCTION_EXECUTION_TIME_WITH_TAG_WITH_EDGE_TIME(tag, edgeTime) - LOG_FUNCTION_EXECUTION_TIME_WITH_TAG_WITH_EDGE_TIME(SomeTag, 0.2)```
+
 ## Release Setup
 If you want to benchmark your code in shipping mode you can do this with next steps:
 * In your *.Target.cs file add two lines
