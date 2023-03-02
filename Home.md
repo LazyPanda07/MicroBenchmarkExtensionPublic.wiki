@@ -34,4 +34,4 @@ GlobalDefinitions.Add("MICRO_BENCHMARK_EXTENSION_SHIPPING=1");
 * Now you can locate logs files in your build folder(```'YourGameName'/Binaries/'Platform'/Logs/```)
 
 ## Notes
-Pure functions not yet supported
+Pure functions not supported
