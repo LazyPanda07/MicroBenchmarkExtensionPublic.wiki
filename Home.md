@@ -15,7 +15,9 @@ PublicDependencyModuleNames.Add("MicroBenchmarkExtension");
 
 ## C++ Usage
 First of all you need to include this file to use benchmark logging  
-```#include "FunctionExecutionTimeLogger.h"```  
+```
+#include "FunctionExecutionTimeLogger.h"
+```  
 Now you have all of these macros to benchmark
 * ```LOG_EXECUTION_TIME(tag, function) - LOG_EXECUTION_TIME(SomeTag, call(firstParameter, secondParameter))```
 * ```LOG_EXECUTION_TIME_WITH_EDGE_TIME(tag, edgeTime, function) - LOG_EXECUTION_TIME_WITH_EDGE_TIME(SomeTag, 0.2, call(firstParameter, secondParameter))```
